@@ -7,7 +7,7 @@
   },
   "arguments": {
     "execute": {
-      "url": "https://webhook.site/YOUR-ID",
+      "url": "https://webhook.site/d9ce391e-0752-4d0c-9988-df1c975ab4db",
       "verb": "POST",
       "body": {
         "mobile": "{{Contact.Default.MobileNumber}}",
@@ -17,10 +17,10 @@
   },
   "configurationArguments": {
     "validate": {
-      "url": "https://webhook.site/YOUR-ID"
+      "url": "https://webhook.site/d9ce391e-0752-4d0c-9988-df1c975ab4db"
     },
     "publish": {
-      "url": "https://webhook.site/YOUR-ID"
+      "url": "https://webhook.site/d9ce391e-0752-4d0c-9988-df1c975ab4db"
     }
   }
 }
