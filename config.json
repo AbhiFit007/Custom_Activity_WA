@@ -1,0 +1,26 @@
+{
+  "workflowApiVersion": "1.1",
+  "type": "REST",
+  "metaData": {
+    "icon": "https://via.placeholder.com/40",
+    "category": "message"
+  },
+  "arguments": {
+    "execute": {
+      "url": "https://webhook.site/YOUR-ID",
+      "verb": "POST",
+      "body": {
+        "mobile": "{{Contact.Default.MobileNumber}}",
+        "name": "{{Contact.Default.FirstName}}"
+      }
+    }
+  },
+  "configurationArguments": {
+    "validate": {
+      "url": "https://webhook.site/YOUR-ID"
+    },
+    "publish": {
+      "url": "https://webhook.site/YOUR-ID"
+    }
+  }
+}
